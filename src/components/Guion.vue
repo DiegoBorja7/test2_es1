@@ -30,51 +30,100 @@ export default {
 
 </script>
 
-<style>
+<style scoped>
 .guion-container {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 40px;
+    padding: 50px 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    animation: slideIn 0.5s ease-out;
+    width: 100%;
+    max-width: 950px;
     justify-content: center;
-    border: 2px solid black;
-    padding: 20px;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .mensaje {
-    padding: 20px;
-    border-radius: 10px;
+    padding: 32px;
+    border-radius: 12px;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 0.6s ease-out 0.2s backwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 
 .mensaje p {
-    margin: 10px 0;
-    font-size: 24px;
-    font-weight: bold;
+    margin: 12px 0;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.mensaje p:first-child {
+    font-size: 26px;
+    font-weight: 700;
 }
 
 .mensaje-victoria {
-    background-color: #a5cbff;
-    border: 2px solid #3106cb;
-    color: #2c1a6f;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
 }
 
 .mensaje-derrota {
-    background-color: #f8d7da;
-    border: 2px solid #dc3545;
-    color: #721c24;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    box-shadow: 0 8px 24px rgba(245, 87, 108, 0.4);
 }
 
 button {
-    background-color: white;
-    color: black;
-    padding: 10px 20px;
-    border: 2px solid black;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 8px;
     cursor: pointer;
-    font-weight: bold;
-    font-size: 20px;
+    font-weight: 600;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
 }
 
 button:hover {
-    background-color: #f5f5f5;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.6);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
 }
 </style>

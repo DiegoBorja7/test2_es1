@@ -1,0 +1,18 @@
+# Configuración de Netlify para Vue.js
+
+[build]
+  # Comando para construir la aplicación
+  command = "npm run build"
+  
+  # Directorio donde se generan los archivos de producción
+  publish = "dist"
+
+# Configuración de redirecciones para SPA (Single Page Application)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Variables de entorno (si las necesitas en el futuro)
+[build.environment]
+  NODE_VERSION = "14"

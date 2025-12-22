@@ -46,6 +46,10 @@ export default {
 <style>
 .container-main {
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
 }
 </style>

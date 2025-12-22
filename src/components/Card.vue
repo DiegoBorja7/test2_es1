@@ -84,48 +84,89 @@ export default {
 
 </script>
 
-<style>
-p {
-    font-size: 24px;
-    font-weight: bold;
-}
-
+<style scoped>
 .card-container {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
-    justify-content: center;
-    border: 2px solid black;
+    gap: 40px;
+    padding: 50px 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    max-width: 950px;
 }
 
-.image {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 10px;
+.card-container:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
 }
 
 .stats {
     display: flex;
     flex-direction: row;
     align-items: center;
+    gap: 24px;
+    width: 100%;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 16px 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.stats p {
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.image {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
     gap: 20px;
+    padding: 30px 20px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 button {
-    background-color: white;
-    color: black;
-    padding: 10px 20px;
-    border: 2px solid black;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 8px;
     cursor: pointer;
-    font-weight: bold;
-    font-size: 20px;
+    font-weight: 600;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.6);
+}
+
+button:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
 }
 
 button:disabled {
-    background-color: #ccc;
+    background: #cbd5e0;
     cursor: not-allowed;
     opacity: 0.6;
+    box-shadow: none;
 }
 </style>
