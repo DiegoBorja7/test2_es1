@@ -6,10 +6,11 @@
 ![Axios](https://img.shields.io/badge/Axios-1.13.2-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/deployed/deploy-status?style=for-the-badge)](https://yesnoapp-uce-web.netlify.app/)
 
 **Juego de casino interactivo con mecánicas de slots y API aleatoria**
 
-[📖 Documentación](#-tabla-de-contenidos) • [🎮 Cómo Jugar](#-guía-de-uso) • [💻 Instalación](#-instalación-y-configuración)
+[📖 Documentación](#-tabla-de-contenidos) • [🎮 Cómo Jugar](#-guía-de-uso) • [💻 Instalación](#-instalación-y-configuración) • [🚀 Demo Live](https://yesnoapp-uce-web.netlify.app/)
 
 </div>
 
@@ -57,9 +58,9 @@ Este proyecto fue desarrollado como parte de la evaluación sumativa final de Pr
 
 ### 🌐 Demo en Vivo
 
-**🚀 [Probar la Aplicación en Vivo](#)** _(Próximamente en Netlify)_
+**🚀 [Probar la Aplicación en Vivo](https://yesnoapp-uce-web.netlify.app/)** [![Netlify](https://img.shields.io/badge/Netlify-Deployed-00C7B7?style=flat-square&logo=netlify)](https://yesnoapp-uce-web.netlify.app/)
 
-La aplicación estará deployada en Netlify y completamente funcional. Podrás probar todas las funcionalidades:
+La aplicación está desplegada en Netlify y completamente funcional. Puedes probar todas las funcionalidades:
 
 - ✅ Jugar con 5 intentos
 - ✅ Ver imágenes aleatorias desde la API

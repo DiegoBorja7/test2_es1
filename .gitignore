@@ -1,23 +1,129 @@
-.DS_Store
-node_modules
-/dist
+# ===========================
+# Dependencias
+# ===========================
+node_modules/
+jspm_packages/
 
+# ===========================
+# Build y Distribución
+# ===========================
+dist/
+build/
+.cache/
+out/
+.next/
+.nuxt/
+.vuepress/dist/
 
-# local env files
+# ===========================
+# Variables de Entorno
+# ===========================
+.env
 .env.local
 .env.*.local
+.env.production
+.env.development
+.env.test
 
-# Log files
+# ===========================
+# Logs
+# ===========================
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
 
-# Editor directories and files
-.idea
-.vscode
+# ===========================
+# IDEs y Editores
+# ===========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+.project
+.classpath
+.settings/
+
+# ===========================
+# Sistemas Operativos
+# ===========================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===========================
+# Testing y Coverage
+# ===========================
+coverage/
+*.lcov
+.nyc_output/
+test-results/
+.jest/
+
+# ===========================
+# Cache
+# ===========================
+.npm
+.eslintcache
+.stylelintcache
+.parcel-cache
+.cache
+
+# ===========================
+# Archivos Temporales
+# ===========================
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ===========================
+# Yarn
+# ===========================
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ===========================
+# Otros
+# ===========================
+.yarn-integrity
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+.vscode-test
